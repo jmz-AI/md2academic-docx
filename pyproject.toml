@@ -1,0 +1,20 @@
+[project]
+name = "md2academic-docx"
+version = "1.0.0"
+description = "Convert Chinese academic Markdown (with footnotes) to properly formatted Word .docx following CY/T 120/121 standards"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "python-docx>=0.8.11",
+    "lxml>=4.9",
+    "pandoc>=2.0",
+]
+
+[project.scripts]
+md2academic = "md2academic.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
